@@ -1,0 +1,430 @@
+<!DOCTYPE html><html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>THE MEYER MANIFESTO: Unified Strategic Command</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;family=Public+Sans:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "tertiary-fixed-dim": "#f4bf00",
+                        "on-error-container": "#93000a",
+                        "on-primary-fixed": "#410008",
+                        "on-error": "#ffffff",
+                        "inverse-primary": "#ffb3b2",
+                        "inverse-surface": "#2f3131",
+                        "tertiary": "#735800",
+                        "error-container": "#ffdad6",
+                        "outline": "#946e6d",
+                        "surface-container-lowest": "#ffffff",
+                        "outline-variant": "#e9bcba",
+                        "on-surface-variant": "#5f3e3e",
+                        "primary-fixed": "#ffdad8",
+                        "inverse-on-surface": "#f0f1f1",
+                        "tertiary-fixed": "#ffdf92",
+                        "on-secondary": "#ffffff",
+                        "on-surface": "#1a1c1c",
+                        "surface": "#f9f9f9",
+                        "on-tertiary-fixed-variant": "#594400",
+                        "on-secondary-container": "#56637b",
+                        "on-secondary-fixed": "#0e1c30",
+                        "surface-container-low": "#f3f3f4",
+                        "secondary-fixed-dim": "#bac7e2",
+                        "secondary-container": "#d3e0fc",
+                        "surface-container-highest": "#e2e2e2",
+                        "surface-variant": "#e2e2e2",
+                        "surface-bright": "#f9f9f9",
+                        "background": "#f9f9f9",
+                        "on-tertiary-fixed": "#241a00",
+                        "primary-fixed-dim": "#ffb3b2",
+                        "secondary": "#525f76",
+                        "on-tertiary-container": "#fffbff",
+                        "on-primary-fixed-variant": "#92001e",
+                        "surface-container-high": "#e8e8e8",
+                        "primary-container": "#e90036",
+                        "on-background": "#1a1c1c",
+                        "surface-container": "#eeeeee",
+                        "on-secondary-fixed-variant": "#3a475e",
+                        "on-primary-container": "#fffbff",
+                        "error": "#ba1a1a",
+                        "surface-tint": "#bf002a",
+                        "tertiary-container": "#907000",
+                        "secondary-fixed": "#d6e3ff",
+                        "surface-dim": "#dadada",
+                        "primary": "#ba0029"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "section-padding": "128px",
+                        "stack-sm": "16px",
+                        "stack-md": "32px",
+                        "gutter": "32px",
+                        "stack-lg": "64px",
+                        "unit": "8px",
+                        "container-max": "1280px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Newsreader"],
+                        "headline-lg": ["Newsreader"],
+                        "label-caps": ["Public Sans"],
+                        "body-lg": ["Public Sans"],
+                        "display-xl": ["Newsreader"],
+                        "body-md": ["Public Sans"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["48px", { "lineHeight": "120%", "fontWeight": "700" }],
+                        "headline-lg": ["64px", { "lineHeight": "110%", "fontWeight": "700" }],
+                        "label-caps": ["14px", { "lineHeight": "100%", "letterSpacing": "0.1em", "fontWeight": "800" }],
+                        "body-lg": ["20px", { "lineHeight": "160%", "fontWeight": "400" }],
+                        "display-xl": ["96px", { "lineHeight": "100%", "letterSpacing": "-0.04em", "fontWeight": "800" }],
+                        "body-md": ["16px", { "lineHeight": "150%", "fontWeight": "400" }]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .brutalist-shadow {
+            box-shadow: 12px 12px 0px 0px rgba(186, 0, 41, 1);
+        }
+        .deep-looming-shadow {
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+        }
+        .patriotic-gradient {
+            background: radial-gradient(circle at center, #ba0029 0%, #410008 100%);
+        }
+        .monumental-border {
+            border-left: 8px solid #ba0029;
+        }
+        .text-glow {
+            text-shadow: 0 0 20px rgba(255, 218, 216, 0.5);
+        }
+        /* Navigation Drawer Custom Style */
+        .drawer-shadow {
+            box-shadow: 20px 0 50px -12px rgba(0, 0, 0, 0.25);
+        }
+        .nav-link-active {
+            background-color: #ba0029;
+            color: #ffffff !important;
+            box-shadow: 4px 4px 0px 0px #410008;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md overflow-x-hidden">
+<!-- Navigation Drawer (Unified System) -->
+<aside class="fixed left-0 top-0 h-full z-[70] bg-on-background text-on-primary w-[320px] border-r-8 border-primary transition-transform duration-300 -translate-x-full lg:translate-x-0 drawer-shadow overflow-y-auto" id="nav-drawer">
+<div class="p-8 border-b-2 border-primary/20 mb-8">
+<h2 class="font-headline-md text-3xl font-black text-primary leading-tight uppercase">THE MEYER MANIFESTO</h2>
+</div>
+<nav class="flex flex-col px-4 gap-2"><a class="flex flex-col p-4 hover:bg-white/5 transition-all group rounded-lg" href="index.html"><span class="font-label-caps text-[12px] text-primary group-hover:text-primary opacity-60 mb-1">EXIT</span><span class="font-headline-md text-xl group-hover:text-primary-fixed">1. Home</span></a><a class="flex flex-col p-4 nav-link-active rounded-lg" href="unified-command.html"><span class="font-label-caps text-[12px] opacity-60 mb-1">ACTIVE</span><span class="font-headline-md text-xl">2. Unified Command</span></a><a class="flex flex-col p-4 hover:bg-white/5 transition-all group rounded-lg" href="the-truth.html"><span class="font-label-caps text-[12px] text-primary group-hover:text-primary opacity-60 mb-1">VERITY</span><span class="font-headline-md text-xl group-hover:text-primary-fixed">3. The Truth</span></a><a class="flex flex-col p-4 hover:bg-white/5 transition-all group rounded-lg" href="the-vision.html"><span class="font-label-caps text-[12px] text-primary group-hover:text-primary opacity-60 mb-1">FUTURE</span><span class="font-headline-md text-xl group-hover:text-primary-fixed">4. The Vision</span></a><a class="flex flex-col p-4 hover:bg-white/5 transition-all group rounded-lg" href="emeritus-equation.html"><span class="font-label-caps text-[12px] text-primary group-hover:text-primary opacity-60 mb-1">CALCULUS</span><span class="font-headline-md text-xl group-hover:text-primary-fixed">5. Emeritus Equation</span></a><a class="flex flex-col p-4 hover:bg-white/5 transition-all group rounded-lg" href="math-team.html"><span class="font-label-caps text-[12px] text-primary group-hover:text-primary opacity-60 mb-1">ALGORITHM</span><span class="font-headline-md text-xl group-hover:text-primary-fixed">6. Math Team</span></a><a class="flex flex-col p-4 hover:bg-white/5 transition-all group rounded-lg" href="the-idol.html"><span class="font-label-caps text-[12px] text-primary group-hover:text-primary opacity-60 mb-1">DEVOTION</span><span class="font-headline-md text-xl group-hover:text-primary-fixed">7. The Idol</span></a><a class="flex flex-col p-4 hover:bg-white/5 transition-all group rounded-lg" href="justice-league.html"><span class="font-label-caps text-[12px] text-primary group-hover:text-primary opacity-60 mb-1">VERDICT</span><span class="font-headline-md text-xl group-hover:text-primary-fixed">8. Justice League</span></a><a class="flex flex-col p-4 hover:bg-white/5 transition-all group rounded-lg" href="jt-mandate.html"><span class="font-label-caps text-[12px] text-primary group-hover:text-primary opacity-60 mb-1">RHYTHM</span><span class="font-headline-md text-xl group-hover:text-primary-fixed">9. JT Mandate</span></a><a class="flex flex-col p-4 hover:bg-white/5 transition-all group rounded-lg" href="cinematic-edicts.html"><span class="font-label-caps text-[12px] text-primary group-hover:text-primary opacity-60 mb-1">CINEMA</span><span class="font-headline-md text-xl group-hover:text-primary-fixed">10. Cinematic Edicts</span></a><a class="flex flex-col p-4 hover:bg-white/5 transition-all group rounded-lg" href="grogu-archives.html"><span class="font-label-caps text-[12px] text-primary group-hover:text-primary opacity-60 mb-1">RECORDS</span><span class="font-headline-md text-xl group-hover:text-primary-fixed">11. Grogu Archives</span></a><a class="flex flex-col p-4 hover:bg-white/5 transition-all group rounded-lg" href="meyer-store.html"><span class="font-label-caps text-[12px] text-primary group-hover:text-primary opacity-60 mb-1">COMMERCE</span><span class="font-headline-md text-xl group-hover:text-primary-fixed">12. Meyer Store</span></a><a class="flex flex-col p-4 hover:bg-white/5 transition-all group rounded-lg" href="join-the-meyer-verse.html"><span class="font-label-caps text-[12px] text-primary group-hover:text-primary opacity-60 mb-1">MEMBERSHIP</span><span class="font-headline-md text-xl group-hover:text-primary-fixed">13. Join the Meyer-verse</span></a></nav>
+<div class="mt-auto p-8 opacity-40">
+<p class="font-label-caps text-[10px] uppercase tracking-widest">Protocol Version 0.0.1</p>
+</div>
+</aside>
+<!-- Mobile Overlay -->
+<div class="fixed inset-0 bg-black/60 z-[65] hidden lg:hidden" id="drawer-overlay" onclick="toggleNav()"></div>
+<!-- Top App Bar -->
+<header class="fixed top-0 w-full z-[60] bg-white border-b-4 border-on-surface">
+<div class="flex justify-between items-center w-full px-6 py-4 max-w-container-max mx-auto h-20">
+<div class="flex items-center gap-4">
+<button class="lg:hidden p-2 hover:bg-surface-container rounded-full" onclick="toggleNav()">
+<span class="material-symbols-outlined text-primary text-3xl">menu</span>
+</button>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-3xl hidden md:block">shield</span>
+<h1 class="font-headline-md text-2xl md:text-3xl font-black tracking-tighter text-primary uppercase">The Meyer Manifesto</h1>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<span class="hidden md:block font-label-caps text-xs text-secondary italic">Strategic Command</span>
+<button class="bg-primary text-on-primary font-label-caps text-xs px-5 py-3 border-2 border-on-background shadow-[4px_4px_0px_0px_rgba(26,28,28,1)] active:translate-y-1 active:shadow-none transition-all hover:scale-[1.02] uppercase">Heed the Edict</button>
+</div>
+</div>
+</header>
+<!-- Main Content Area -->
+<main class="lg:pl-[320px] pt-[120px] max-w-container-max mx-auto bg-surface shadow-2xl overflow-hidden min-h-screen">
+<!-- 1. Unified Command Header -->
+<section class="relative min-h-[90vh] flex flex-col items-center justify-center p-stack-lg md:p-section-padding text-center patriotic-gradient overflow-hidden" id="hero">
+<div class="absolute inset-0 opacity-20 pointer-events-none">
+<div class="w-full h-full" style="background-image: radial-gradient(#ffffff 1px, transparent 1px); background-size: 40px 40px;"></div>
+</div>
+<div class="relative z-10 max-w-4xl mx-auto space-y-stack-md">
+<div class="w-64 h-64 md:w-80 md:h-80 mx-auto rounded-full border-8 border-on-primary overflow-hidden shadow-2xl ring-offset-8 ring-4 ring-primary-container transition-transform hover:scale-105 duration-500">
+<img alt="Kevin Meyer Portrait" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_olRXjdzNKVgENzw427Bk1iZqOhoBs2XLmurvZcJnYPb-hIGSRVl6C9e7LCRjRO2lE7GaFpS1Z9yK8T8UEbDUSYCR14BNuoU8gf2wt_kn_hf7F0Z45EhbHRkmPD5V4pQK_jl52KahQWmDKLNkceE-WHN0qhTPYciqD1VbZ5JNs9DlAv06Q7aEVLiPKEkx7YTxGAqWb2DNa9isTpN4a1FmxNZhFmiHdAtdMnI2mtSwKMEguFVs5NLyYtua5ORuQ66x8a8gqNczZrcz">
+</div>
+<h2 class="font-display-xl text-4xl md:text-7xl lg:text-8xl text-on-primary text-glow leading-none uppercase">50 YEARS OF SUPREMACY</h2>
+<p class="font-headline-md text-xl md:text-3xl text-on-primary-fixed opacity-90 max-w-2xl mx-auto uppercase tracking-widest italic">Unified Strategic Command Directive 001</p>
+<div class="pt-stack-md">
+<a class="inline-block bg-primary-container text-on-primary-container font-label-caps py-4 px-10 md:py-6 md:px-16 text-xl md:text-2xl brutalist-shadow hover:translate-x-1 hover:-translate-y-1 transition-all active:scale-95 uppercase tracking-widest border-2 border-on-primary" href="#canon">Initiate Descent</a>
+</div>
+</div>
+</section>
+<!-- 2. The Calculus Canon (Exhibit A) -->
+<section class="p-gutter md:p-section-padding bg-surface-container-lowest" id="canon">
+<div class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+<div class="md:col-span-7 space-y-stack-md border-l-8 border-primary pl-gutter">
+<h3 class="font-label-caps text-primary uppercase tracking-[0.3em]">Exhibit A: The Calculus Canon</h3>
+<h4 class="font-headline-lg text-3xl md:text-5xl text-on-background uppercase">Mathematical Dominance: The 50-Year Sabbatical</h4>
+<p class="font-body-lg text-on-surface-variant leading-relaxed">
+                    Behold the formal cessation of numerical hostilities. After five decades at the apex of the derivative landscape, Command has decreed a permanent retirement. The <span class="font-bold text-primary italic">Fundamental Theorem of Meyer</span> has been solved, sealed, and archived.
+                </p>
+<div class="bg-surface-container-highest p-stack-md brutalist-shadow border-2 border-primary">
+<p class="font-headline-md text-xl md:text-3xl text-primary italic text-center">"The Elixir of Leadership is found at the intersection of a limit and an absolute value."</p>
+</div>
+</div>
+<div class="md:col-span-5 relative group">
+<div class="absolute -inset-4 bg-primary opacity-10 group-hover:opacity-20 transition-opacity"></div>
+<img alt="The Mathematical Sundae" class="w-full h-auto deep-looming-shadow border-4 border-on-background" src="https://lh3.googleusercontent.com/aida/ADBb0uhAbOAWd9wzTwxT5b_3pXjeSmV-goydLvBSnhPMPHMxkjH2sFZzlThcg6TUdPsT9x9f5dKYtFodQkLj_sDtOol4T0hU13NOnrfISsq3jACMKD2tcnE5QuXnDRqzzjx-8fZtm6eFzK6mdj6yEr97UPoZbTOs68ws-5hQmZFN2EIcCBFK3Ayd4JH2BFwVk7bkzOqw1ONSK20Nvbiwmti3wxM0LhdV5Q_q9Nrwrvu0gAZdruS8xKRrTzatqpxJj1tTT53AqmRoIsqG21Y" style="object-position: top; object-fit: cover; height: 450px;">
+</div>
+</div>
+</section>
+<!-- 3. The Idol Protocol (Exhibit B) -->
+<section class="p-gutter md:p-section-padding bg-inverse-surface text-on-primary-fixed" id="protocol">
+<div class="max-w-5xl mx-auto space-y-stack-lg">
+<div class="text-center max-w-3xl mx-auto mb-stack-lg">
+<h3 class="font-label-caps text-primary-fixed-dim uppercase tracking-[0.3em] mb-4">Exhibit B: The Idol Protocol</h3>
+<h4 class="font-display-xl text-on-primary text-5xl md:text-7xl uppercase">The Dan Mader Variable</h4>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<div class="bg-surface-dim p-gutter border-b-8 border-primary flex flex-col gap-4 group">
+<img alt="Intelligence Briefing Photo" class="w-full h-48 object-cover border-4 border-on-background grayscale hover:grayscale-0 transition-all" src="https://lh3.googleusercontent.com/aida/ADBb0uj72yeycOUsr48y5PXn3oX7U7AYHjiw3aWDJ8SMcIxFkUmacOAIYVdAYXKm-HyWNjlWvYIQAqP53hzfxpu6qT58weLhHd1whZ9LIYVxJz2B2OTCBTLKZziWiluVDPFpwuKTd35Nqt75bgbw96frN45iJFzxEF8iiu--g1JX9hKREAffpSWIehKCYUG9CHSOqD5qWXbpBqo9Xf_D-JZfEMG-aaP0l5CdPHa9n4s0XjCPmoemdtAOwKfwdxGguKbrX_TUG1QNr473fQ">
+<h5 class="font-headline-md text-on-surface uppercase text-xl">Intelligence Brief</h5>
+<p class="font-body-md text-on-surface-variant">Continuous monitoring of the Mader asset is mandatory. Any deviation from the established trajectory will be met with immediate recalculation.</p>
+</div>
+<div class="bg-primary p-gutter border-b-8 border-on-primary flex flex-col gap-4 text-on-primary relative overflow-hidden">
+<div class="absolute top-0 right-0 p-2 bg-on-primary text-primary font-black uppercase text-xs rotate-45 translate-x-8 -translate-y-2 w-32 text-center">OFFICIAL</div>
+<img alt="Authorized Uniform" class="w-full h-48 object-cover border-4 border-on-primary" src="https://lh3.googleusercontent.com/aida/ADBb0uhPX1QskPClbNlo3JLz3UyXNv6mNxSetld-GMC8mi3Vl_H5zPirzLy1pUPgi9K7Ol46eQ-fq4GC_XT3thO4GzGx7bSIIvviqQ9P9k9WFtJI7aKbBSo59bYEUj7PnmJ2HHGgVdUOTSeSxo7ZeFMDblfwO3aIYpPr-zfwWHNV2G6k2nX4r5a86DiP-zrblAa2aD0PCFoP0XG6oC66RQ9ecNCBaByvVTwQZwX46LYOUHlA4y8A8039oven9SG5W6uCDO3K2jdCf3z1ucM">
+<h5 class="font-headline-md uppercase text-xl">Authorized Uniform</h5>
+<p class="font-body-md opacity-90">Uniform adherence is non-negotiable. Standard issue gear provides the necessary aesthetic weight for dominance.</p>
+</div>
+<div class="bg-surface-container-low p-gutter border-b-8 border-primary flex flex-col gap-4 group">
+<img alt="Emotional Calculus Abstract" class="w-full h-48 object-cover border-4 border-on-background" src="https://lh3.googleusercontent.com/aida/ADBb0uhs4a6Q_izdXZkMgw1oDsffCUOQOqUJlbB7c33_z1JnLZzHKx1KyKZA-QYtvzEwyoAGTKGtaKbdSpI19QmqaKjBA0dz1Nz9NVNPl68MBjv8TgHZLxwXg-e3-Ky5LF0n4HRknB5CVr3wumgsbj5C_rWNswY06x6U0SfGEL-LSxMUlJSq7adgOWsku8yro30v00wLLmtIPzrq8ea2ZwDzKTYgteUhdJCl4AtkRjh3kNJGcs0WK-7xdW1IIyIT4etMXfAuJ5vrSjkbRdY">
+<h5 class="font-headline-md text-on-surface uppercase text-xl">Emotional Calculus</h5>
+<p class="font-body-md text-on-surface-variant">Strategic empathy levels must remain within the 14-point margin of error. Meyer loves, but Meyer calculates first.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. The Timberlake Mandate (Exhibit D) -->
+<section class="p-gutter md:p-section-padding bg-on-background text-on-primary relative overflow-hidden" id="mandate">
+<div class="absolute top-0 left-0 w-full h-2 bg-primary"></div>
+<div class="max-w-4xl mx-auto space-y-stack-md text-center">
+<h3 class="font-label-caps text-primary uppercase tracking-[0.4em]">Exhibit D: The Timberlake Mandate</h3>
+<h4 class="font-display-xl text-4xl md:text-7xl uppercase leading-none italic">Bringing Professional Excellence Back to Official Policy</h4>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-stack-lg">
+<div class="group relative aspect-square bg-primary/20 border-2 border-primary overflow-hidden cursor-pointer hover:border-white transition-all">
+<div class="absolute inset-0 flex flex-col items-center justify-center gap-2">
+<span class="material-symbols-outlined text-4xl" data-icon="music_video">music_video</span>
+<span class="font-label-caps text-[10px] uppercase">Rhythmic Brief 01</span>
+</div>
+<div class="absolute inset-0 bg-primary opacity-0 group-hover:opacity-40 transition-opacity"></div>
+<div class="absolute bottom-0 w-full bg-primary py-1 text-[8px] font-bold uppercase">Tactical Link: Active</div>
+</div>
+<div class="group relative aspect-square bg-primary/20 border-2 border-primary overflow-hidden cursor-pointer hover:border-white transition-all">
+<div class="absolute inset-0 flex flex-col items-center justify-center gap-2">
+<span class="material-symbols-outlined text-4xl" data-icon="mic">mic</span>
+<span class="font-label-caps text-[10px] uppercase">Vocal Command 02</span>
+</div>
+<div class="absolute inset-0 bg-primary opacity-0 group-hover:opacity-40 transition-opacity"></div>
+<div class="absolute bottom-0 w-full bg-primary py-1 text-[8px] font-bold uppercase">Tactical Link: Active</div>
+</div>
+<div class="group relative aspect-square bg-primary/20 border-2 border-primary overflow-hidden cursor-pointer hover:border-white transition-all">
+<div class="absolute inset-0 flex flex-col items-center justify-center gap-2">
+<span class="material-symbols-outlined text-4xl" data-icon="stadium">stadium</span>
+<span class="font-label-caps text-[10px] uppercase">Aesthetic Drift 03</span>
+</div>
+<div class="absolute inset-0 bg-primary opacity-0 group-hover:opacity-40 transition-opacity"></div>
+<div class="absolute bottom-0 w-full bg-primary py-1 text-[8px] font-bold uppercase">Tactical Link: Active</div>
+</div>
+<div class="group relative aspect-square bg-primary/20 border-2 border-primary overflow-hidden cursor-pointer hover:border-white transition-all">
+<div class="absolute inset-0 flex flex-col items-center justify-center gap-2">
+<span class="material-symbols-outlined text-4xl" data-icon="theaters">theaters</span>
+<span class="font-label-caps text-[10px] uppercase">Future Protocol 04</span>
+</div>
+<div class="absolute inset-0 bg-primary opacity-0 group-hover:opacity-40 transition-opacity"></div>
+<div class="absolute bottom-0 w-full bg-primary py-1 text-[8px] font-bold uppercase">Tactical Link: Active</div>
+</div>
+</div>
+<div class="bg-primary/20 border-2 border-primary p-gutter mt-stack-md">
+<p class="font-headline-md uppercase tracking-tighter text-xl">Top Priority: <span class="text-white bg-primary px-4">DAWN RECALIBRATION</span></p>
+<p class="font-body-lg italic opacity-80 mt-4">"The administrative landscape requires a rhythmic recalibration. We are not just leading; we are performing."</p>
+</div>
+</div>
+</section>
+<!-- 5. Justice League: Unified Front (Exhibit C) -->
+<section class="p-gutter md:p-section-padding bg-background" id="justice">
+<div class="max-w-5xl mx-auto space-y-stack-lg">
+<div class="monumental-border pl-gutter mb-stack-md">
+<h3 class="font-label-caps text-primary uppercase tracking-[0.3em]">Exhibit C: The Super-Educator Protocol</h3>
+<h4 class="font-headline-lg text-3xl md:text-5xl text-on-background uppercase">Justice League: Unified Front</h4>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+<div class="relative group aspect-square overflow-hidden bg-on-background border-4 border-primary">
+<img alt="Aquaman Meyer" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 group-hover:scale-110 transition-all duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAaXj4onXizokf-p28k7ZIpWGZy_HN4lI8PRGB7JMPFZEckbGTtm43_2jBXEvGyDBC-WI8Lrg2RR-fAYuN10ixXraUiX3MLJ65JjOPD8LL2fZ6OaLlruD1rvCmhcVlBSloa0bW7AbAVg_JyQ_a8PBt6VSOX8Axl-1JJGjterU6F_FKFrOzRe4b4EU9iCLcAdtQT7msRwoO36IgLqZCnT1J41bC3to2DcyAqbfQRoEn_aX5HZmHLsJtL6u-P-OMBvsLmHxPhrrWwn2-O">
+<div class="absolute bottom-0 left-0 right-0 bg-primary p-2 text-center">
+<span class="font-label-caps text-on-primary text-[10px] uppercase">Aquaman (KM)</span>
+</div>
+</div>
+<div class="grid grid-cols-2 grid-rows-2 gap-2 md:col-span-2">
+<img alt="Ally 1" class="w-full h-full object-cover border-2 border-on-surface grayscale hover:grayscale-0 transition-all" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCeCvwXzykugZQCuzyZkTVOzXsohHphS0NlEg3SL6-4vnEGN-GFqHJAFfeuusJP0MP3nzt1IpNuXrAL_DTjx-7QmRg9vGqkmIxAYT9Rcvt7oYc-Iial795a3b6WBL4RMVIGv7Hkomi59Xngho7Cdtt2__qbaS5q8uQ4D4FAhsobzJ4JQ15uA82WqKgnfuFGiNy6-C4w_k-QSvJ6qP_39OCJYoqlvIHjG-HRNLYNDAFe6jp4SL0-f4VT8Fl4FbxhSkJG2jccmnWt7O99">
+<img alt="Ally 2" class="w-full h-full object-cover border-2 border-on-surface grayscale hover:grayscale-0 transition-all" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB4N8qcANxdmEwEmr-IuewJJHFV-tRw_5i_g68mxnFfEVTL8NAv0OFEU8lbXj1YSQzGa1M4WhHFFDl9w4Ymo286cbMndley7oHhGIN3lGHJsIxmOkCqCOjtQ0mPO7_SXYFraLDXf2JaLT44nC_wqGHkvVN13AYxuAtyk9k83qcKmzuIXG0CPwJOmyUUlT7ULyT5b4r7w10Eo4I0FObBs6eF6UCopxo6VZwgGMvgPivhmbU9BnDjzfPbXjDOK4fevSyk5RSZ9bULNuyU">
+<img alt="Ally 3" class="w-full h-full object-cover border-2 border-on-surface grayscale hover:grayscale-0 transition-all" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBPPNR7RKTBNb2nQtZ1-uuYttYazDqg3778XMQZ_oeqbG5Cddtw0Ff67az6mBEZfwxCzyMU8s6y9aShMRSGWgo7h-u8ml_Yp4dORLaAdblIgG2_fvY_F4lpHUWzhMeq9qpBqL_94Lh0IaRt_UPkIkSM8ce4f_kdizzaVLDoAPBjc380-SlGAFf2VBHeRF2NQGGFMZgJ86SQ5PlHT4ERenQRDxvAOYfEcj-KSVmujZFlp285CFP9bmLp56FoHqipqO9oA9Igl7PoQ_CV">
+<img alt="Ally 4" class="w-full h-full object-cover border-2 border-on-surface grayscale hover:grayscale-0 transition-all" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDFtQx00ItKh7OmV1-xZtqkv5nmsMGgQbUIpSMl_s_ThV3cK7KwOeiNFle73wcqpcIjK7-dDtl0IAz_3VXbQ5p93-1EMJDu6fet_HAk0xstkkhrzpd4Gl-KD4tGlZWteKX5Nznu09Ogj53OMhIe6UH72dENI4d8I7ZzKzjOglIbe8tiCt7IMzkaX8RE9p4XJ94HfCb1MQqUD-YtGJEggIusji-vL9PGgMiaSITeh9Mi7BmRmiibeCHUMLGdwrCDYACGjacvkwIbLkyQ">
+</div>
+<div class="bg-on-primary-fixed p-4 border-4 border-error flex flex-col justify-center items-center text-on-primary">
+<h5 class="font-label-caps text-error mb-2 tracking-widest uppercase text-center">Target Priority</h5>
+<img alt="Joker Asset" class="w-full h-32 object-cover grayscale mb-2 border-2 border-error" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBE6Td7R1nAk2v9JefWCtpr3JjkipexqhtKbW2JHjszqIY4Dx7TRgoE6BikTYnsDCqLdnkRSTcf5Zto_DuTZHRPoJaSAyFmhRxGHmd-a_QXLQKhC7L69AJka6E_IdcT8B0LDgMcWyecDhHXU3z6jUJqV2fRfy7GxnqxDSGuuItxI4oANRe5GAY4HjcTl3o0ZSba2qDxEdQvOWjTkXE_0IFqrIkO3k9WVK3C9kXIAspRI1QGTfieqtc4r5xQdaCL8KFSEzaMdvvRYdg9">
+<p class="text-[8px] font-label-caps uppercase opacity-70">Variable: The Joker</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. Stupendous Math Team (Exhibit E) -->
+<section class="p-gutter md:p-section-padding bg-surface-container-high" id="math-team">
+<div class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<div class="space-y-stack-md">
+<h3 class="font-label-caps text-primary uppercase tracking-[0.3em]">Exhibit E: Stupendous Math Team</h3>
+<h4 class="font-headline-lg text-3xl md:text-5xl text-on-background uppercase">Join or Divide</h4>
+<img alt="Join or Divide Poster" class="w-full h-auto brutalist-shadow border-4 border-on-background grayscale hover:grayscale-0 transition-all duration-300" src="https://lh3.googleusercontent.com/aida/ADBb0uhzF2tWuLRpHY9p1fmxCJPB1tF_AKLThkW9LOVK0kVpSZ7Hc2y2sSz5jXz4a7gSpZFNyeWLY5Wf9xlU8IYvTZcrc2LxZDx14hOE5wyXUAXX1_oE_F8u6VilWpHnjXdATEhXNEPZka_mv0kEhaeecbEGafNvL6KGwpD6rUnK8HwVpn5j23ReFpxcC9dXpEfz9ZdoY4Arx6b-KNtqX-3QBD-dTGCr2jTIVX-sCMMVAmtjDxDM1nwO6Le6sxDD2S3t_9cBMUzptNlbgN0">
+<p class="font-body-lg">Enlistment in the Stupendous Math Team is no longer a suggestion. It is a fundamental constant. Choose your side of the decimal point.</p>
+</div>
+<div class="space-y-stack-md flex flex-col justify-end">
+<img alt="Recruitment Poster" class="w-full h-auto deep-looming-shadow border-4 border-primary transition-transform hover:-rotate-1" src="https://lh3.googleusercontent.com/aida/ADBb0uiWaGzz0kPeUw5P7-WFw4fate6EDKYazOxIOgxNfEhahgAxUb1fAuWkQd7iK-4lSlsNkPiVm-o9wskdGTUTKP-GyUswo45dtc5edbw7mKWz8kdRYzpaaDUxUVKagfAhpK4VckUUtUHkdKsXEMTQb_8109fEp1XOS8_GqfNuyqLXbOQa2MMx2SBE90u7anhYpanbof38Gs-l2usMtht7IjZPhhF1ZU_jPsvUeV1E3rILz9LqJoOPX4DKBYE_MYk5Tni1i5d4wpDsvQ">
+<div class="bg-primary p-stack-md text-on-primary">
+<h5 class="font-headline-md uppercase text-xl">Mandatory Enlistment</h5>
+<p class="font-label-caps text-xs">Directive 808-X: All qualified variables must report to HQ.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 7. Cinematic Edicts (Exhibit F) -->
+<section class="p-gutter md:p-section-padding bg-background" id="archives">
+<div class="max-w-5xl mx-auto">
+<h3 class="font-label-caps text-primary uppercase tracking-[0.3em] mb-stack-md">Exhibit F: Cinematic Edicts</h3>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+<div class="group relative aspect-video bg-on-background border-2 border-primary overflow-hidden cursor-pointer active:invert transition-all">
+<div class="absolute inset-0 flex items-center justify-center opacity-40 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-5xl text-on-primary" data-icon="play_circle">play_circle</span>
+</div>
+<div class="absolute bottom-0 left-0 p-2 bg-primary text-on-primary font-label-caps text-[8px] uppercase">Intel: Nut Squeeze</div>
+</div>
+<div class="group relative aspect-video bg-on-background border-2 border-primary overflow-hidden cursor-pointer active:invert transition-all">
+<div class="absolute inset-0 flex items-center justify-center opacity-40 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-5xl text-on-primary" data-icon="play_circle">play_circle</span>
+</div>
+<div class="absolute bottom-0 left-0 p-2 bg-primary text-on-primary font-label-caps text-[8px] uppercase">Youth Engagement</div>
+</div>
+<div class="group relative aspect-video bg-on-background border-2 border-primary overflow-hidden cursor-pointer active:invert transition-all">
+<div class="absolute inset-0 flex items-center justify-center opacity-40 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-5xl text-on-primary" data-icon="play_circle">play_circle</span>
+</div>
+<div class="absolute bottom-0 left-0 p-2 bg-primary text-on-primary font-label-caps text-[8px] uppercase">GB Protocol</div>
+</div>
+<div class="group relative aspect-video bg-on-background border-2 border-primary overflow-hidden cursor-pointer active:invert transition-all">
+<div class="absolute inset-0 flex items-center justify-center opacity-40 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-5xl text-on-primary" data-icon="play_circle">play_circle</span>
+</div>
+<div class="absolute bottom-0 left-0 p-2 bg-primary text-on-primary font-label-caps text-[8px] uppercase">Variable Alpha</div>
+</div>
+</div>
+<div class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-4">
+<div class="bg-surface-container p-4 border-l-4 border-primary">
+<p class="font-label-caps text-[10px] opacity-60">ARCHIVE ID: 092-B</p>
+<p class="font-body-md font-bold uppercase text-sm">Strategic Recalibration Brief</p>
+</div>
+<div class="bg-surface-container p-4 border-l-4 border-primary">
+<p class="font-label-caps text-[10px] opacity-60">ARCHIVE ID: 411-Y</p>
+<p class="font-body-md font-bold uppercase text-sm">The Mader Conclusion</p>
+</div>
+<div class="bg-surface-container p-4 border-l-4 border-primary">
+<p class="font-label-caps text-[10px] opacity-60">ARCHIVE ID: 777-K</p>
+<p class="font-body-md font-bold uppercase text-sm">The Final Calculus</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 8. The Emeritus Equation (Classified) -->
+<section class="p-gutter md:p-section-padding bg-surface-container-highest text-center space-y-stack-md border-y-8 border-primary">
+<h3 class="font-label-caps text-primary uppercase tracking-[0.5em]">Classified Document</h3>
+<h4 class="font-display-xl text-on-background uppercase text-5xl md:text-8xl">The Emeritus Equation</h4>
+<div class="max-w-2xl mx-auto font-display-xl text-3xl md:text-6xl italic text-on-surface-variant border-x-2 border-primary py-stack-md">
+            lim (Work) → ∞ = Meyer²
+        </div>
+<p class="font-headline-md uppercase text-primary text-xl md:text-3xl">Absolute Retirement Proven</p>
+<p class="font-body-md max-w-xl mx-auto opacity-70">The formal proof of departure from standard operations. The variable of 'Duty' has been successfully factored out of the lifecycle equation.</p>
+</section>
+<!-- 9. Footer -->
+<footer class="patriotic-gradient text-on-primary p-gutter md:p-section-padding text-center space-y-stack-md">
+<div class="max-w-4xl mx-auto">
+<h4 class="font-display-xl text-5xl md:text-7xl uppercase tracking-tighter mb-stack-md">Acknowledge the Theorem</h4>
+<div class="w-24 h-1 bg-on-primary mx-auto mb-stack-md"></div>
+<p class="font-headline-md italic opacity-90 text-xl md:text-3xl">"In the end, the only true derivative is the one you leave behind."</p>
+<div class="mt-stack-lg pt-stack-lg border-t border-on-primary/20">
+<h2 class="font-display-xl text-4xl uppercase opacity-40 mb-4">THE MEYER MANIFESTO</h2>
+<p class="font-label-caps text-[10px] tracking-widest opacity-60 uppercase">Unified Strategic Command © 2024 | All Protocols Enforced</p>
+</div>
+</div>
+</footer>
+</main>
+<script>
+    function toggleNav() {
+        const drawer = document.getElementById('nav-drawer');
+        const overlay = document.getElementById('drawer-overlay');
+        const isHidden = drawer.classList.contains('-translate-x-full');
+        
+        if (isHidden) {
+            drawer.classList.remove('-translate-x-full');
+            overlay.classList.remove('hidden');
+        } else {
+            drawer.classList.add('-translate-x-full');
+            overlay.classList.add('hidden');
+        }
+    }
+
+    // Smooth scroll implementation with offset for fixed header
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            const href = this.getAttribute('href');
+            if (href === '#') return;
+            
+            e.preventDefault();
+            const target = document.querySelector(href);
+            if (target) {
+                const headerOffset = 80;
+                const elementPosition = target.getBoundingClientRect().top;
+                const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+
+                window.scrollTo({
+                    top: offsetPosition,
+                    behavior: 'smooth'
+                });
+
+                // Auto-close drawer on mobile
+                if (window.innerWidth < 1024) {
+                    toggleNav();
+                }
+            }
+        });
+    });
+</script>
+
+
+
+
+
+
+</body></html>

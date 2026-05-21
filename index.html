@@ -1,0 +1,359 @@
+<!DOCTYPE html><html class="light" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>The Supreme Educator | Meyer Manifesto</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,700;0,800;1,700;1,800&amp;family=Public+Sans:wght@400;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary": "#ffffff",
+                    "on-primary": "#ffffff",
+                    "tertiary-fixed-dim": "#f4bf00",
+                    "on-error-container": "#93000a",
+                    "on-primary-fixed": "#410008",
+                    "on-error": "#ffffff",
+                    "inverse-primary": "#ffb3b2",
+                    "inverse-surface": "#2f3131",
+                    "tertiary": "#735800",
+                    "error-container": "#ffdad6",
+                    "outline": "#946e6d",
+                    "surface-container-lowest": "#ffffff",
+                    "outline-variant": "#e9bcba",
+                    "on-surface-variant": "#5f3e3e",
+                    "primary-fixed": "#ffdad8",
+                    "inverse-on-surface": "#f0f1f1",
+                    "tertiary-fixed": "#ffdf92",
+                    "on-secondary": "#ffffff",
+                    "on-surface": "#1a1c1c",
+                    "surface": "#f9f9f9",
+                    "on-tertiary-fixed-variant": "#594400",
+                    "on-secondary-container": "#56637b",
+                    "on-secondary-fixed": "#0e1c30",
+                    "surface-container-low": "#f3f3f4",
+                    "secondary-fixed-dim": "#bac7e2",
+                    "secondary-container": "#d3e0fc",
+                    "surface-container-highest": "#e2e2e2",
+                    "surface-variant": "#e2e2e2",
+                    "surface-bright": "#f9f9f9",
+                    "background": "#f9f9f9",
+                    "on-tertiary-fixed": "#241a00",
+                    "primary-fixed-dim": "#ffb3b2",
+                    "secondary": "#525f76",
+                    "on-tertiary-container": "#fffbff",
+                    "on-primary-fixed-variant": "#92001e",
+                    "surface-container-high": "#e8e8e8",
+                    "primary-container": "#FF003C",
+                    "on-background": "#1a1c1c",
+                    "surface-container": "#eeeeee",
+                    "on-secondary-fixed-variant": "#3a475e",
+                    "on-primary-container": "#fffbff",
+                    "error": "#ba1a1a",
+                    "surface-tint": "#FF003C",
+                    "tertiary-container": "#907000",
+                    "secondary-fixed": "#d6e3ff",
+                    "surface-dim": "#dadada",
+                    "primary": "#FF003C"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "section-padding": "128px",
+                    "stack-sm": "16px",
+                    "stack-md": "32px",
+                    "gutter": "32px",
+                    "stack-lg": "64px",
+                    "unit": "8px",
+                    "container-max": "1280px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Newsreader", "serif"],
+                    "headline-lg": ["Newsreader", "serif"],
+                    "label-caps": ["Public Sans", "sans-serif"],
+                    "body-lg": ["Public Sans", "sans-serif"],
+                    "display-xl": ["Newsreader", "serif"],
+                    "body-md": ["Public Sans", "sans-serif"]
+            },
+            "fontSize": {
+                    "headline-md": ["48px", {"lineHeight": "120%", "fontWeight": "700"}],
+                    "headline-lg": ["64px", {"lineHeight": "110%", "fontWeight": "700"}],
+                    "label-caps": ["14px", {"lineHeight": "100%", "letterSpacing": "0.1em", "fontWeight": "800"}],
+                    "body-lg": ["20px", {"lineHeight": "160%", "fontWeight": "400"}],
+                    "display-xl": ["96px", {"lineHeight": "100%", "letterSpacing": "-0.04em", "fontWeight": "800"}],
+                    "body-md": ["16px", {"lineHeight": "150%", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 48;
+        }
+        body {
+            background-color: #f9f9f9;
+        }
+        .drawer-shadow {
+            box-shadow: 20px 0 50px -12px rgba(0, 0, 0, 0.25);
+        }
+        /* Custom scrollbar for drawer */
+        #nav-drawer::-webkit-scrollbar {
+            width: 4px;
+        }
+        #nav-drawer::-webkit-scrollbar-track {
+            background: rgba(255, 255, 255, 0.05);
+        }
+        #nav-drawer::-webkit-scrollbar-thumb {
+            background: #FF003C;
+        }
+    </style>
+</head>
+<body class="font-body-md text-on-surface overflow-x-hidden">
+<!-- Navigation Drawer -->
+<aside class="fixed inset-y-0 left-0 w-[280px] z-[80] flex flex-col bg-surface-container-highest dark:bg-inverse-surface border-r-8 border-primary shadow-[12px_0px_30px_rgba(0,0,0,0.5)] transform -translate-x-full lg:translate-x-0 transition-transform duration-500 pt-0" id="nav-drawer"><div class="p-6 border-b-4 border-on-surface bg-surface flex items-center justify-between lg:justify-center">
+  <span class="font-headline-md text-2xl text-primary uppercase italic font-black">THE DOCTRINE</span>
+  <button class="lg:hidden text-on-surface" onclick="toggleNav()">
+    <span class="material-symbols-outlined">close</span>
+  </button>
+</div>
+<nav class="flex-1 overflow-y-auto drawer-scroll py-4 flex flex-col gap-1 px-4">
+  <a class="flex items-center gap-3 p-3 bg-primary text-on-primary font-bold transition-all active:scale-95 duration-100" href="index.html">
+    <span class="material-symbols-outlined text-xl">home</span>
+    <span class="font-label-caps text-sm">Home</span>
+  </a>
+  <a class="flex items-center gap-3 p-3 text-on-surface-variant font-medium hover:text-primary hover:bg-surface-variant transition-all active:scale-95 duration-100" href="unified-command.html">
+    <span class="material-symbols-outlined text-xl">account_tree</span>
+    <span class="font-label-caps text-sm">Unified Command</span>
+  </a>
+  <a class="flex items-center gap-3 p-3 text-on-surface-variant font-medium hover:text-primary hover:bg-surface-variant transition-all active:scale-95 duration-100" href="the-truth.html">
+    <span class="material-symbols-outlined text-xl">verified</span>
+    <span class="font-label-caps text-sm">The Truth</span>
+  </a>
+  <a class="flex items-center gap-3 p-3 text-on-surface-variant font-medium hover:text-primary hover:bg-surface-variant transition-all active:scale-95 duration-100" href="the-vision.html">
+    <span class="material-symbols-outlined text-xl">visibility</span>
+    <span class="font-label-caps text-sm">The Vision</span>
+  </a>
+  <a class="flex items-center gap-3 p-3 text-on-surface-variant font-medium hover:text-primary hover:bg-surface-variant transition-all active:scale-95 duration-100" href="emeritus-equation.html">
+    <span class="material-symbols-outlined text-xl">calculate</span>
+    <span class="font-label-caps text-sm">Emeritus Equation</span>
+  </a>
+  <a class="flex items-center gap-3 p-3 text-on-surface-variant font-medium hover:text-primary hover:bg-surface-variant transition-all active:scale-95 duration-100" href="math-team.html">
+    <span class="material-symbols-outlined text-xl">functions</span>
+    <span class="font-label-caps text-sm">Math Team</span>
+  </a>
+  <a class="flex items-center gap-3 p-3 text-on-surface-variant font-medium hover:text-primary hover:bg-surface-variant transition-all active:scale-95 duration-100" href="the-idol.html">
+    <span class="material-symbols-outlined text-xl">star</span>
+    <span class="font-label-caps text-sm">The Idol</span>
+  </a>
+  <a class="flex items-center gap-3 p-3 text-on-surface-variant font-medium hover:text-primary hover:bg-surface-variant transition-all active:scale-95 duration-100" href="justice-league.html">
+    <span class="material-symbols-outlined text-xl">shield</span>
+    <span class="font-label-caps text-sm">Justice League</span>
+  </a>
+  <a class="flex items-center gap-3 p-3 text-on-surface-variant font-medium hover:text-primary hover:bg-surface-variant transition-all active:scale-95 duration-100" href="jt-mandate.html">
+    <span class="material-symbols-outlined text-xl">rule</span>
+    <span class="font-label-caps text-sm">JT Mandate</span>
+  </a>
+  <a class="flex items-center gap-3 p-3 text-on-surface-variant font-medium hover:text-primary hover:bg-surface-variant transition-all active:scale-95 duration-100" href="cinematic-edicts.html">
+    <span class="material-symbols-outlined text-xl">movie</span>
+    <span class="font-label-caps text-sm">Cinematic Edicts</span>
+  </a>
+  <a class="flex items-center gap-3 p-3 text-on-surface-variant font-medium hover:text-primary hover:bg-surface-variant transition-all active:scale-95 duration-100" href="grogu-archives.html">
+    <span class="material-symbols-outlined text-xl">child_care</span>
+    <span class="font-label-caps text-sm">Grogu Archives</span>
+  </a>
+  <a class="flex items-center gap-3 p-3 text-on-surface-variant font-medium hover:text-primary hover:bg-surface-variant transition-all active:scale-95 duration-100" href="meyer-store.html">
+    <span class="material-symbols-outlined text-xl">shopping_cart</span>
+    <span class="font-label-caps text-sm">Meyer Store</span>
+  </a>
+  <a class="flex items-center gap-3 p-3 text-on-surface-variant font-medium hover:text-primary hover:bg-surface-variant transition-all active:scale-95 duration-100" href="join-the-meyer-verse.html">
+    <span class="material-symbols-outlined text-xl">person_add</span>
+    <span class="font-label-caps text-sm">Join the Meyer-verse</span>
+  </a>
+</nav>
+<div class="mt-auto p-8 opacity-40">
+  <p class="font-label-caps text-[10px] uppercase tracking-widest">Protocol Version 0.0.1</p>
+</div></aside>
+<!-- Mobile Overlay -->
+
+<!-- Top App Bar -->
+<div class="fixed inset-0 bg-black/60 z-[55] hidden" id="drawer-overlay" onclick="toggleNav()"></div><nav class="fixed top-0 w-full z-[70] bg-surface dark:bg-inverse-surface border-b-4 border-on-surface dark:border-outline shadow-[8px_8px_0px_0px_rgba(26,28,28,1)]"><div class="flex justify-between items-center w-full px-8 py-4 max-w-container-max mx-auto h-20">
+  <div class="flex items-center gap-4">
+    <button class="lg:hidden p-2 hover:bg-surface-container rounded-full" onclick="toggleNav()">
+      <span class="material-symbols-outlined text-primary text-3xl">menu</span>
+    </button>
+    <a class="flex items-center gap-4 group" href="index.html">
+      <h1 class="font-headline-md text-2xl md:text-3xl font-black tracking-tighter text-primary dark:text-primary-fixed uppercase">THE SUPREME EDUCATOR</h1>
+    </a>
+  </div>
+  <button class="font-label-caps text-xs bg-primary text-on-primary px-4 py-2 hover:bg-primary transition-all duration-150 hover:scale-[1.02] active:translate-y-1 hidden md:block">
+    HEED THE EDICT
+  </button>
+</div></nav>
+<!-- Main Content Area with sidebar offset on desktop -->
+<main class="lg:ml-[280px] pt-20 pb-0 min-h-screen flex flex-col items-center w-full">
+<!-- Hero Section -->
+<section class="flex flex-col items-center text-center px-gutter py-24 w-full bg-surface-container-lowest border-b-4 border-on-surface">
+<div class="relative mb-stack-lg">
+<div class="absolute -top-4 -left-4 w-full h-full border-4 border-primary z-0"></div>
+<img alt="Kevin Meyer" class="relative z-10 border-4 border-on-background grayscale hover:grayscale-0 transition-all duration-700 shadow-[12px_12px_0px_0px_rgba(255,0,60,1)] w-[240px]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCa2QTGriNfqjET-QNEFt9qE2fFAxzVlo3OnRuek0fKeg9TaVrMp_kgCVsV73GnBW7WAwq28mXO_4ROx8F-8zBvsandViIXZ5KWPf2xJMmMrsrFHUMWVbrHMebFqTY6EASX6wW3RG0tgeOqXjM2gJTJlTT5YiHr6DTA_o7bx4SCMBRByNILT9igSlh8he2bfQ4Y9thaDnz1VgKPDclYYegw-gjATYlVQRuMEJtQ0HpIK20DXTxNV8MoIPihb_zgw1XTGGzpIF85KzR">
+<div class="absolute -bottom-4 -right-4 bg-primary text-on-primary px-4 py-2 font-label-caps text-xs z-20">AUTHORIZED IDENTITY</div>
+</div>
+<div class="max-w-4xl px-4">
+<p class="font-label-caps text-sm text-primary font-bold tracking-[0.3em] mb-4 uppercase">Final Edition: The 50th Year Mandate</p>
+<h2 class="font-display-xl text-5xl md:text-8xl mb-stack-sm text-on-background uppercase leading-none">
+                    National Email <br>
+<span class="text-primary italic font-black">Kevin Meyer</span> Day
+                </h2>
+<div class="inline-block border-y-4 border-primary py-4 px-12 my-stack-md">
+<p class="font-headline-md text-3xl uppercase tracking-widest text-secondary">May 22, 2026</p>
+</div>
+<div class="max-w-2xl mx-auto mb-stack-lg">
+<p class="font-headline-md text-xl md:text-2xl uppercase tracking-normal text-on-surface bg-primary/5 py-8 px-10 border-l-8 border-primary text-left italic">
+                        Commemorating 50 years of mathematical dominance, the clock strikes zero. This is the final National Email Kevin Meyer Day. A 50-year teaching legacy culminates in one last day of mandatory correspondence.
+                    </p>
+</div>
+<p class="font-body-lg text-lg max-w-xl mx-auto italic text-on-surface-variant opacity-80">
+                    "Enhancing reading skills is not a choice; it is an outcome of rigorous correspondence."
+                </p>
+</div>
+</section>
+<!-- Progress Tracker -->
+<section class="bg-on-background text-primary py-12 border-b-8 border-primary w-full">
+<div class="max-w-4xl mx-auto px-gutter flex flex-col items-center gap-8">
+<div class="text-center">
+<h3 class="font-headline-lg text-4xl md:text-6xl leading-none mb-2">TARGET: 500</h3>
+<p class="font-label-caps text-xs opacity-70 uppercase tracking-[0.2em]">Final Legacy Quota</p>
+</div>
+<div class="w-full bg-white/10 h-16 border-4 border-primary p-2">
+<div class="bg-primary h-full w-[65%] flex items-center justify-end px-4 relative" style="width: 65%; transition: width 2s cubic-bezier(0.65, 0, 0.35, 1);">
+<span class="font-label-caps text-sm text-on-primary font-black">65% SECURED</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Intelligence Briefs -->
+<section class="py-section-padding px-gutter max-w-container-max mx-auto w-full">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-5xl md:text-6xl mb-4 uppercase italic">Intelligence Briefs</h2>
+<div class="h-2 w-32 bg-primary mx-auto"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- JT Brief -->
+<div class="bg-white border-4 border-on-background p-8 shadow-[12px_12px_0px_0px_#FF003C] flex flex-col hover:-translate-y-2 transition-transform duration-300">
+<div class="mb-6 flex justify-between items-start">
+<span class="material-symbols-outlined text-5xl text-primary" style="font-variation-settings: 'FILL' 1;">grade</span>
+<span class="font-label-caps text-[10px] bg-on-background text-on-primary px-3 py-1">PRIORITY 01</span>
+</div>
+<h4 class="font-headline-md text-3xl mb-4 uppercase font-black">JT</h4>
+<p class="font-body-md text-on-surface-variant flex-grow leading-relaxed">Formal recognition of the absolute truth regarding Justin Timberlake's cultural supremacy. Your emails must reflect this undeniable reality.</p>
+</div>
+<!-- Grogu Brief -->
+<div class="bg-white border-4 border-on-background p-8 shadow-[12px_12px_0px_0px_#FF003C] flex flex-col hover:-translate-y-2 transition-transform duration-300">
+<div class="mb-6 flex justify-between items-start">
+<span class="material-symbols-outlined text-5xl text-primary" style="font-variation-settings: 'FILL' 1;">child_care</span>
+<span class="font-label-caps text-[10px] bg-on-background text-on-primary px-3 py-1">PRIORITY 02</span>
+</div>
+<h4 class="font-headline-md text-3xl mb-4 uppercase font-black">Grogu</h4>
+<p class="font-body-md text-on-surface-variant flex-grow leading-relaxed">Integration of the Child into daily communications is a requirement for spiritual stability. Love for Grogu is a mandate, not a choice.</p>
+</div>
+<!-- Mader Brief -->
+<div class="bg-white border-4 border-on-background p-8 shadow-[12px_12px_0px_0px_#FF003C] flex flex-col hover:-translate-y-2 transition-transform duration-300">
+<div class="mb-6 flex justify-between items-start">
+<span class="material-symbols-outlined text-5xl text-primary" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="font-label-caps text-[10px] bg-on-background text-on-primary px-3 py-1">PRIORITY 03</span>
+</div>
+<h4 class="font-headline-md text-3xl mb-4 uppercase font-black">Dan Mader</h4>
+<p class="font-body-md text-on-surface-variant flex-grow leading-relaxed">The ultimate idol and variable to be isolated. Calculations regarding his superiority are foundational to the manifesto.</p>
+</div>
+</div>
+</section>
+<!-- Call To Action -->
+<section class="relative py-section-padding overflow-hidden bg-primary/5 w-full flex justify-center border-y-4 border-on-background">
+<div class="relative z-10 max-w-4xl mx-auto px-gutter text-center">
+<div class="mb-8 flex justify-center gap-6">
+<span class="material-symbols-outlined text-primary text-5xl animate-pulse">alternate_email</span>
+<span class="material-symbols-outlined text-primary text-5xl animate-pulse delay-75">forward_to_inbox</span>
+<span class="material-symbols-outlined text-primary text-5xl animate-pulse delay-150">mail</span>
+</div>
+<h2 class="font-display-xl text-6xl md:text-8xl text-on-background mb-8 uppercase leading-tight">Final Command</h2>
+<p class="font-headline-md text-xl md:text-2xl mb-12 max-w-2xl mx-auto uppercase">
+                    The quota of 500 emails must be met. Ensure your email reaches meyerke@kaukaunasd.org before the clock strikes midnight on May 22, 2026. This is the final deadline for compliance.
+                </p>
+<a class="inline-block bg-primary text-on-primary font-headline-md text-3xl md:text-5xl px-12 py-8 border-4 border-on-background shadow-[16px_16px_0px_0px_#1a1c1c] hover:shadow-none hover:translate-x-4 hover:translate-y-4 transition-all active:scale-95 text-center uppercase italic font-black" href="mailto:meyerke@kaukaunasd.org?subject=Mandatory Email - May 22, 2026&amp;body=I am complying with the National Email Kevin Meyer Day mandate. JT is the most awesomist person in the world! Love Baby Yoda I do.">
+                    Send Edict Now
+                </a>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-on-background text-surface-variant py-20 border-t-8 border-primary w-full">
+<div class="flex flex-col items-center justify-center gap-8 text-center px-gutter w-full">
+<h2 class="font-headline-md text-4xl text-primary font-black uppercase tracking-tighter">The Supreme Educator</h2>
+<div class="flex flex-wrap justify-center gap-6">
+<a class="font-label-caps text-xs text-on-primary/60 hover:text-primary transition-colors uppercase font-bold" href="index.html">Home</a>
+<a class="font-label-caps text-xs text-on-primary/60 hover:text-primary transition-colors uppercase font-bold" href="unified-command.html">Unified Command</a>
+<a class="font-label-caps text-xs text-on-primary/60 hover:text-primary transition-colors uppercase font-bold" href="the-truth.html">The Truth</a>
+<a class="font-label-caps text-xs text-on-primary/60 hover:text-primary transition-colors uppercase font-bold" href="the-vision.html">The Vision</a>
+<a class="font-label-caps text-xs text-on-primary/60 hover:text-primary transition-colors uppercase font-bold" href="emeritus-equation.html">Emeritus Equation</a>
+<a class="font-label-caps text-xs text-on-primary/60 hover:text-primary transition-colors uppercase font-bold" href="math-team.html">Math Team</a>
+<a class="font-label-caps text-xs text-on-primary/60 hover:text-primary transition-colors uppercase font-bold" href="the-idol.html">The Idol</a>
+<a class="font-label-caps text-xs text-on-primary/60 hover:text-primary transition-colors uppercase font-bold" href="justice-league.html">Justice League</a>
+<a class="font-label-caps text-xs text-on-primary/60 hover:text-primary transition-colors uppercase font-bold" href="jt-mandate.html">JT Mandate</a>
+<a class="font-label-caps text-xs text-on-primary/60 hover:text-primary transition-colors uppercase font-bold" href="cinematic-edicts.html">Cinematic Edicts</a>
+<a class="font-label-caps text-xs text-on-primary/60 hover:text-primary transition-colors uppercase font-bold" href="grogu-archives.html">Grogu Archives</a>
+<a class="font-label-caps text-xs text-on-primary/60 hover:text-primary transition-colors uppercase font-bold" href="meyer-store.html">Meyer Store</a>
+<a class="font-label-caps text-xs text-on-primary/60 hover:text-primary transition-colors uppercase font-bold" href="join-the-meyer-verse.html" style="opacity: 0;">Join the Meyer-verse</a>
+</div>
+<div class="pt-8 border-t border-white/10 w-full max-w-md">
+<p class="font-label-caps text-[10px] opacity-30 uppercase tracking-[0.3em]">© MMXXVI The Supreme Educator. All calculations final.</p>
+</div>
+</div>
+</footer>
+</main>
+<!-- Floating Scroll Trigger -->
+<div class="fixed bottom-8 right-8 z-50 cursor-pointer group" onclick="window.scrollTo({top:0, behavior:'smooth'})">
+<div class="bg-primary text-on-primary p-5 rounded-full shadow-[6px_6px_0px_0px_#1a1c1c] group-hover:translate-y-[-4px] transition-all border-2 border-on-background">
+<span class="material-symbols-outlined text-4xl font-black">arrow_upward</span>
+</div>
+</div>
+<script>
+        function toggleNav() {
+            const drawer = document.getElementById('nav-drawer');
+            const overlay = document.getElementById('drawer-overlay');
+            const isHidden = drawer.classList.contains('-translate-x-full');
+            
+            if (isHidden) {
+                drawer.classList.remove('-translate-x-full');
+                overlay.classList.remove('hidden');
+            } else {
+                drawer.classList.add('-translate-x-full');
+                overlay.classList.add('hidden');
+            }
+        }
+
+        // Dynamic counter effect
+        document.addEventListener('DOMContentLoaded', () => {
+            const progressBar = document.querySelector('.bg-primary.h-full.w-\\[65\\%\\]');
+            if (progressBar) {
+                progressBar.style.width = '0%';
+                setTimeout(() => {
+                    progressBar.style.transition = 'width 2s cubic-bezier(0.65, 0, 0.35, 1)';
+                    progressBar.style.width = '65%';
+                }, 500);
+            }
+        });
+    </script>
+
+
+
+
+
+
+</body></html>
